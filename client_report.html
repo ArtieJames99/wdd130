@@ -4,10 +4,104 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Client Report</title>
+    <style>
+        :root {
+            --jex-blue: #315c7d;
+            --jex-dark-blue: #16324f;
+            --jex-yellow: #f2c14e;
+            --jex-paper: #f7f4ef;
+            --jex-border: #bcc3c8;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--jex-paper);
+            color: #263238;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            padding: 14px 6%;
+            background: var(--jex-blue);
+            color: white;
+            border-bottom: 4px solid var(--jex-yellow);
+        }
+
+        header img {
+            width: 120px;
+            height: auto;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1.25rem, 3vw, 2rem);
+        }
+
+        main {
+            max-width: 960px;
+            margin: 28px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            margin: 22px 0;
+            padding: 20px 24px;
+            background: white;
+            border: 1px solid var(--jex-border);
+            border-left: 5px solid var(--jex-blue);
+            border-radius: 6px;
+        }
+
+        h2 {
+            margin-top: 0;
+            color: var(--jex-dark-blue);
+        }
+
+        h3 {
+            color: var(--jex-blue);
+            margin-bottom: 4px;
+        }
+
+        a {
+            color: var(--jex-blue);
+            overflow-wrap: anywhere;
+        }
+
+        .ai-disclaimer {
+            margin: 30px 0 6px;
+            padding: 8px 12px;
+            color: #315c7d;
+            background: #eaf0f3;
+            border-left: 3px solid var(--jex-yellow);
+            border-radius: 3px;
+            font-size: 0.75rem;
+        }
+
+        footer {
+            padding: 18px;
+            text-align: center;
+            color: #dce5eb;
+            background: var(--jex-dark-blue);
+            font-size: 0.85rem;
+        }
+    </style>
 </head>
 <body>
+    <header>
+        <img src="Portfolio/images/jexmix-logo.png" alt="JexMix logo">
+        <h1>WDD 130 Client Developer Team Report</h1>
+    </header>
     <main>
-        <h1>WDD 130 Client Developer Team Project Report</h1>
+        <section>
+            <h2>Client Developer Team Project Report</h2>
 
         <h2>Client Report — Project 11</h2>
         <h3>Content and Images</h3>
@@ -21,6 +115,9 @@
         <h3>Site Link</h3>
         <p><a href="https://zachwduerksen.github.io/cse130_project_11/index.html">https://zachwduerksen.github.io/cse130_project_11/index.html</a></p>
 
+        </section>
+
+        <section>
         <h2>Lead Developer Report — Project 12</h2>
         <h3>Team Management</h3>
         <p>I managed the development team through Microsoft Teams. I created a team space where we could communicate and where I could assign tasks to the junior developers.</p>
@@ -33,6 +130,9 @@
         <h3>Site Link</h3>
         <p><a href="https://artiejames99.github.io/wdd130-kelley/">https://artiejames99.github.io/wdd130-kelley/</a></p>
 
+        </section>
+
+        <section>
         <h2>Junior Developer Report — Project 3</h2>
         <h3>Communication with the Team Lead</h3>
         <p>I communicated with my team lead through Microsoft Teams. He did a good job communicating with me, and I did not have many issues.</p>
@@ -45,6 +145,9 @@
         <h3>Site Link</h3>
         <p><a href="https://ruthwikv8.github.io/wdd130-berry/index.html">https://ruthwikv8.github.io/wdd130-berry/index.html</a></p>
 
+        </section>
+
+        <section>
         <h2>Junior Developer Report — Project 19</h2>
         <h3>Communication with the Team Lead</h3>
         <p>I communicated with the team lead through Microsoft Teams. There were communication issues, and I heard from the client more often than I heard from the team lead.</p>
@@ -57,6 +160,9 @@
         <h3>Site Link</h3>
         <p><a href="https://brinkus.github.io/wdd130-sapp/">https://brinkus.github.io/wdd130-sapp/</a></p>
 
+        </section>
+
+        <section>
         <h2>General Experience and Reflections</h2>
         <h3>Most Challenging Part</h3>
         <p>The most challenging part was relying on other people to complete their roles before I could move forward. I overcame this by managing my expectations and planning around my availability and the times when other team members might be online.</p>
@@ -66,6 +172,10 @@
         <p>I would establish a better communication system. I would also schedule a call to understand my team’s needs before giving them tasks and expecting them to complete everything independently.</p>
         <h3>Confidence After the Project</h3>
         <p>I feel more confident working on real-world projects after this experience. Collaborating with Git was especially valuable. Assigning roles can provide good direction for a project, and it was helpful not to have to complete everything by myself.</p>
+        </section>
+
+        <p class="ai-disclaimer">Disclaimer: AI assisted with the styling and presentation of this report. The project experiences and responses are my own.</p>
     </main>
+    <footer>© 2026 AJ Jex | JexMix</footer>
 </body>
 </html>
